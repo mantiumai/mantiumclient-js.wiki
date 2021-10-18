@@ -1,3 +1,5 @@
+
+
 # Prompts
 
 - [List Prompts](#list-prompts)
@@ -142,7 +144,7 @@ const mantiumAi = require('mantiumclient-js');
 }
 
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 ## Create a Prompt
 
@@ -278,7 +280,7 @@ const mantiumAi = require('mantiumclient-js');
 }
 ```
 
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 ## Update Prompt
 
@@ -421,7 +423,7 @@ const mantiumAi = require('mantiumclient-js');
 }
 ```
 
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 
 ## Get Prompt using ID url
@@ -529,7 +531,7 @@ const mantiumAi = require('mantiumclient-js');
   links: {}
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 
 ## Get Prompt
@@ -636,7 +638,7 @@ const mantiumAi = require('mantiumclient-js');
   links: {}
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 
 ## Delete Prompt
@@ -687,7 +689,7 @@ const mantiumAi = require('mantiumclient-js');
 ```js
 {}
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 
 ## Execute Prompt
@@ -749,7 +751,7 @@ const mantiumAi = require('mantiumclient-js');
   warning_message: ''
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 
 ## Get Prompt Result
@@ -819,7 +821,7 @@ const mantiumAi = require('mantiumclient-js');
   warning_message: ''
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 
 ## Try Prompt
@@ -898,4 +900,4 @@ const mantiumAi = require('mantiumclient-js');
   warning_message: null
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
