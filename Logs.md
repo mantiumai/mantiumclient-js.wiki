@@ -1,3 +1,5 @@
+
+
 # Logs
 
 - [List Logs](#list-logs)
@@ -93,7 +95,7 @@ const mantiumAi = require('mantiumclient-js');
   links: { total_items: 103, current_page: 1, next_page: 2 }
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 
 ## Get Log using ID url
@@ -173,7 +175,7 @@ const mantiumAi = require('mantiumclient-js');
 }
 ```
 
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 
 ## Get Log
@@ -253,4 +255,4 @@ const mantiumAi = require('mantiumclient-js');
 }
 ```
 
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
