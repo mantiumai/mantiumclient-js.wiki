@@ -209,7 +209,7 @@ const mantiumAi = require('mantiumclient-js');
   });
 })();
 ```
-## Example of a Error response
+### Example of a Error response
 ```js
 // *************** Prompt Create ***************
 {
