@@ -59,7 +59,7 @@ const mantiumAi = require('mantiumclient-js');
   links: { total_items: 17, current_page: 1 }
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 ## Get AI Engines By Provider
 List all of the AI Engines for a specific AI Provider
@@ -128,7 +128,7 @@ const mantiumAi = require('mantiumclient-js');
   links: { total_items: 9, current_page: 1 }
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 ## Get AI Engine By Name
 Get the details for a specific AI Engine
@@ -181,4 +181,4 @@ const mantiumAi = require('mantiumclient-js');
   links: {}
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
