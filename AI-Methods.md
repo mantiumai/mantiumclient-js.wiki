@@ -64,4 +64,4 @@ const mantiumAi = require('mantiumclient-js');
   links: { total_items: 4, current_page: 1 }
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
