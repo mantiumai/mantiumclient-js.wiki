@@ -1,3 +1,5 @@
+
+
 # Intelets
 
 - [List Intelets](#list-intelets)
@@ -90,7 +92,7 @@ const mantiumAi = require('mantiumclient-js');
   links: { total_items: 1, current_page: 1 }
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 ## Create an Intelet
 
@@ -219,7 +221,7 @@ const mantiumAi = require('mantiumclient-js');
   links: {}
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 ## Update Intelet
 
@@ -306,7 +308,7 @@ const mantiumAi = require('mantiumclient-js');
   links: {}
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 
 ## Get an Intelet using ID url
@@ -386,7 +388,7 @@ const mantiumAi = require('mantiumclient-js');
   links: {}
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 
 ## Get an Intelet
@@ -466,7 +468,7 @@ const mantiumAi = require('mantiumclient-js');
   links: {}
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 
 ## Delete an Intelet
@@ -515,4 +517,4 @@ const mantiumAi = require('mantiumclient-js');
 ```js
 Intelet Deleted
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
