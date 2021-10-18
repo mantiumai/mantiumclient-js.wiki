@@ -9,7 +9,7 @@
 - [Update Tag](#update-tag)
 - [Delete Tag](#delete-tag)
 
-#### List Tags
+## List Tags
 
 Get all of the tags for your selected organization.
 
@@ -44,7 +44,7 @@ const mantiumAi = require('mantiumclient-js');
 })();
 ```
 
-#### Example of a successful completion response
+### Example of a successful completion response
 ```js
 {
   data: [
@@ -71,7 +71,7 @@ const mantiumAi = require('mantiumclient-js');
 ```
 [Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
-#### Create a Tag
+## Create a Tag
 
 Name (string) Tag name
 Description (string) Optional value for tags used to add additional data regarding a tag
@@ -104,7 +104,7 @@ const mantiumAi = require('mantiumclient-js');
   });
 })();
 ```
-#### Example of a successful completion response
+### Example of a successful completion response
 ```js
 {
   data: {
@@ -129,7 +129,7 @@ const mantiumAi = require('mantiumclient-js');
 ```
 [Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
-#### Get Tag using ID url
+## Get Tag using ID url
 
 Get details about a specific tag.
 
@@ -160,7 +160,7 @@ const mantiumAi = require('mantiumclient-js');
   });
 })();
 ```
-#### Example of a successful completion response
+### Example of a successful completion response
 ```js
 // *********** Tag retrieve by id *********
 {
@@ -181,7 +181,7 @@ const mantiumAi = require('mantiumclient-js');
 ```
 [Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
-#### Get Tag
+## Get Tag
 
 Get details about a specific tag.
 
@@ -211,7 +211,7 @@ Tag Id* (string)* required parameter
 })();
 ```
 
-#### Example of a successful completion response
+### Example of a successful completion response
 ```js
 *********** Tag retrieve *********
 {
@@ -232,7 +232,7 @@ Tag Id* (string)* required parameter
 ```
 [Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
-#### Update Tag
+## Update Tag
 
 Update details about a specific tag.
 
@@ -268,7 +268,7 @@ const mantiumAi = require('mantiumclient-js');
   });
 })();
 ```
-#### Example of a successful completion response
+### Example of a successful completion response
 ```js
 // *********** Tag updated *********
 {
@@ -295,7 +295,7 @@ const mantiumAi = require('mantiumclient-js');
 [Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 
-#### Delete Tag
+## Delete Tag
 Delete a specific tag.
 
 Tag Id* (string)* required parameter
@@ -326,7 +326,7 @@ const mantiumAi = require('mantiumclient-js');
   });
 })();
 ```
-#### Example of a successful completion response
+### Example of a successful completion response
 ```js
 // *********** Tag remove *********
 {
