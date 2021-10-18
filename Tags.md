@@ -1,3 +1,5 @@
+
+
 # Tags
 
 - [List Tags](#list-tags)
@@ -67,7 +69,7 @@ const mantiumAi = require('mantiumclient-js');
   links: { total_items: 1, current_page: 1 }
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 #### Create a Tag
 
@@ -125,7 +127,7 @@ const mantiumAi = require('mantiumclient-js');
   links: {}
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 #### Get Tag using ID url
 
@@ -177,7 +179,7 @@ const mantiumAi = require('mantiumclient-js');
   relationships: {}
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 #### Get Tag
 
@@ -228,7 +230,7 @@ Tag Id* (string)* required parameter
   relationships: {}
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 #### Update Tag
 
@@ -290,7 +292,7 @@ const mantiumAi = require('mantiumclient-js');
   links: {}
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 
 #### Delete Tag
@@ -348,4 +350,4 @@ const mantiumAi = require('mantiumclient-js');
   links: {}
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
