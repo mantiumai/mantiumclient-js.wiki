@@ -1,3 +1,5 @@
+
+
 # Auth
 
 get started with the login and use the API
@@ -47,7 +49,7 @@ const mantiumAi = require('mantiumclient-js');
   links: {}
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 ## Logout
 Invalidate a user's Access token (logout)
@@ -107,4 +109,4 @@ const mantiumAi = require('mantiumclient-js');
   links: {}
 }
 ```
-[Go to Table of Contents](#table-of-contents)
+[Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
