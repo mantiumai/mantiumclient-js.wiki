@@ -43,3 +43,6 @@
     - [Get an Intelet using ID url](https://github.com/mantiumai/mantiumclient-js/wiki/Intelets#get-an-intelet-using-id-url)
     - [Get an Intelet ](https://github.com/mantiumai/mantiumclient-js/wiki/Intelets#get-an-intelet)
     - [Delete an Intelet](https://github.com/mantiumai/mantiumclient-js/wiki/Intelets#delete-an-intelet)
+    - [Execute Intelet](https://github.com/mantiumai/mantiumclient-js/wiki/Intelets#execute-intelet)
+    - [Get Intelet Result](https://github.com/mantiumai/mantiumclient-js/wiki/Intelets#get-intelet-result)
+  - [Health](https://github.com/mantiumai/mantiumclient-js/wiki/Health)
