@@ -143,7 +143,9 @@ const mantiumAi = require('mantiumclient-js');
   }
 }
 
-```
+```  
+<a style="padding: 15px; margin: 5px 0px; border-radius: 3px; background:#031224; color: #FFF; font-size: 16px; border: 1px solid"  href="https://stackblitz.com/edit/node-vuot8c?devtoolsheight=33&file=index.js" target="_blank">Try It!</a>  
+
 [Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 ## Create a Prompt
