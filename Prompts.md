@@ -144,7 +144,12 @@ const mantiumAi = require('mantiumclient-js');
 }
 
 ```  
-<a class="button" href="https://stackblitz.com/edit/node-vuot8c?devtoolsheight=33&file=index.js" target="_blank">Try It!</a>  
+<svg width="100" height="50">
+  <a href="https://stackblitz.com/edit/node-vuot8c?devtoolsheight=33&file=index.js" target="_blank">
+    <rect width="100" height="50" style="fill:rgb(0, 179, 250); stroke-width:1;stroke:rgb(0, 0, 0)" />
+    <text x="50" y="25" fill="#FFFFFF" text-anchor="middle" alignment-baseline="middle">Try It!</text>
+  </a>
+</svg>  
 
 [Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
