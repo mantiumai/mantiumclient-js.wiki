@@ -144,7 +144,7 @@ const mantiumAi = require('mantiumclient-js');
 }
 
 ```  
-<a class="btn ml-2 d-none d-md-block" href="https://stackblitz.com/edit/node-vuot8c?devtoolsheight=33&file=index.js" target="_blank">Try It!</a>  
+<a class="button" href="https://stackblitz.com/edit/node-vuot8c?devtoolsheight=33&file=index.js" target="_blank">Try It!</a>  
 
 [Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
