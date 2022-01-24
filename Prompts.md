@@ -147,8 +147,6 @@ const mantiumAi = require('mantiumclient-js');
 
 [Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
-[Try It! link](https://stackblitz.com/edit/node-vuot8c?devtoolsheight=33&file=index.js)
-
 ## Create a Prompt
 
 Body payload
