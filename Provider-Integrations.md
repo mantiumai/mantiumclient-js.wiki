@@ -1,7 +1,7 @@
 # Provider Integrations
 Managing the API keys of your selected organization.
 
-## List Api Keys (GET)
+## List API Keys (GET)
 Get a summary of the api keys your selected organization currently has configured.
 
 [Document link](https://developer.mantiumai.com/reference/list_api_keys_v1_provider_api_keys_get)
@@ -81,7 +81,7 @@ const mantiumAi = require('@mantium/mantiumapi');
 [Go to Table of Contents](https://github.com/mantiumai/mantiumclient-js/wiki#table-of-contents)
 
 
-## Verify Api Key (POST)
+## Verify API Key (POST)
 Confirm that the API Key is valid.
 POST the api key in the data packet: {"api_key": "somekey"}
 If no API Key is provided, we will try to use the saved one
