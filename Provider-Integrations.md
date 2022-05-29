@@ -1,5 +1,3 @@
-
-
 # Provider Integrations
 Managing the API keys of your selected organization.
 
@@ -37,7 +35,7 @@ const mantiumAi = require('@mantium/mantiumapi');
     });
 })();
 ```
-## Example of a successful API response
+### Example of a successful API response
 ```js
 *********** Provider Integrations list response *********
 {
@@ -124,7 +122,7 @@ const mantiumAi = require('@mantium/mantiumapi');
     });
 })();
 ```
-## Example of a successful API response
+### Example of a successful API response
 ```js
 *********** Provider Integrations Verify Key response *********
 [ 'The cohere api key is good!' ]
@@ -174,7 +172,7 @@ const mantiumAi = require('@mantium/mantiumapi');
     });
 })();
 ```
-## Example of a successful API response
+### Example of a successful API response
 ```js
 *********** Provider Integrations Verify Key response *********
 {
@@ -240,7 +238,7 @@ const mantiumAi = require('@mantium/mantiumapi');
     });
 })();
 ```
-## Example of a successful API response
+### Example of a successful API response
 ```js
 *********** Provider Integrations Remove Key response *********
 Deleted 1 key
